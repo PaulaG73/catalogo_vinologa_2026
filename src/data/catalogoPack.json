@@ -170,6 +170,7 @@
     "valle": "Valles de Colchagua y Cachapoal",
     "image": "/img/tripack_alchemysta.jpg",
     "price": "$35.000",
+    "priceOferta": "$30.000",
     "bloques": [
       {
         "tipoCopa": "tinto",
