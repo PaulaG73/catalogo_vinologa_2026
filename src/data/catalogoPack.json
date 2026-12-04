@@ -338,7 +338,6 @@
     "id": "16",
     "title": "N°16 Tripack Grand Levita/MujerAndina Wines",
     "valle": "Valles del Maipo y Colchagua",
-    "agotado": true,
     "image": "/img/tripack_grand_levita.jpg",
     "price": "$69.000",
     "bloques": [
@@ -579,7 +578,6 @@
     "id": "25",
     "title": "N°25 Caja Mujer Andina",
     "valle": "Valles del Itata, Cachapoal, Bío Bío, Maipo y Colchagua",
-    "agotado": true,
     "image": "/img/caja_maw.jpg",
     "price": "$95.000",
     "bloques": [
@@ -601,7 +599,7 @@
       {
         "tipoCopa": "blanco",
         "cantidadBotellas": 1,
-        "nombreVino": "El Infaltable Chardonnay, Valle de Colchagua-Peralillo"
+        "nombreVino": "El Infaltable Albariño, Valle del Maipo-Pirque"
       },
       {
         "tipoCopa": "tinto",

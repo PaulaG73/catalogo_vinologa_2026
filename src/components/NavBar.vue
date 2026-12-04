@@ -11,6 +11,14 @@
               <a class="nav-link" href="#packs">Packs</a>
             </li>
             <li class="nav-item">
+              <a
+                class="nav-link"
+                href="https://catalogoespumantes.netlify.app"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Espumantes</a>
+            </li>
+            <li class="nav-item">
               <a class="nav-link" href="#contacto">Contacto</a>
             </li>
           </ul>
